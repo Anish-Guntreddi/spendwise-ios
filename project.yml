@@ -1,0 +1,90 @@
+name: SpendWise
+options:
+  bundleIdPrefix: com.anishguntreddi
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    GENERATE_INFOPLIST_FILE: YES
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: "1.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    CODE_SIGN_STYLE: Automatic
+targets:
+  SpendWise:
+    type: application
+    platform: iOS
+    sources:
+      - SpendWise
+      - Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.anishguntreddi.spendwise
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        SWIFT_APPROACHABLE_CONCURRENCY: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_NSFaceIDUsageDescription: SpendWise locks your financial data behind Face ID.
+    entitlements:
+      path: SpendWise/SpendWise.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.anishguntreddi.spendwise
+    dependencies:
+      - target: SpendWiseWidget
+        embed: true
+  SpendWiseWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - SpendWiseWidget
+      - Shared
+    info:
+      path: SpendWiseWidget/Info.plist
+      properties:
+        CFBundleDisplayName: SpendWise Budgets
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: SpendWiseWidget/SpendWiseWidget.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.anishguntreddi.spendwise
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.anishguntreddi.spendwise.widgets
+        SKIP_INSTALL: YES
+  SpendWiseTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - SpendWiseTests
+    settings:
+      base:
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        SWIFT_APPROACHABLE_CONCURRENCY: YES
+    dependencies:
+      - target: SpendWise
+  SpendWiseUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - SpendWiseUITests
+    dependencies:
+      - target: SpendWise
+schemes:
+  SpendWise:
+    build:
+      targets:
+        SpendWise: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - SpendWiseTests
+        - SpendWiseUITests

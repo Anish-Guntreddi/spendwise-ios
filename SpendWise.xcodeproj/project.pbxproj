@@ -1,0 +1,799 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01FCB0D22563626ECA540473 /* CSV.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58DF57D03820925B278C7AA1 /* CSV.swift */; };
+		029CEEB93A4ADB67A1235934 /* CategoryManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED446D2B3C83262610D14F45 /* CategoryManagerView.swift */; };
+		0E5D9052721DE609277FFE60 /* SmokeUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 819F1F8CF2BD558677F521AA /* SmokeUITests.swift */; };
+		0E9E4051E71330AE2DD6CD4E /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80AA18A27134759FBEEE22BF /* SharedStore.swift */; };
+		0F9E22216E69C6FC0C99A989 /* TrendsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08C93D1144C36683F68B9978 /* TrendsView.swift */; };
+		13CCA1C8C56DBE4B639BFCD0 /* LockScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CEC1FC85049B78887157CA3 /* LockScreenView.swift */; };
+		13DD10C7FA20CBA24EA591A5 /* BudgetAlerts.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5E39A4DE50F97246D039511 /* BudgetAlerts.swift */; };
+		1582DA28BAB9B11F67ADC878 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DD5AB35107EC908EBFDC5AA /* Models.swift */; };
+		15F4B4D7E96D81674FD45DBC /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250295788B826E6F1F2216EB /* Formatting.swift */; };
+		2F25312DDBF3C64089A0DA8F /* TransactionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7116CAF1441B45E925153BC1 /* TransactionListView.swift */; };
+		3EAF02C26C5EC1D126ED5CBD /* BudgetAlertCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4A83A5C57AFC7BA70C90B73 /* BudgetAlertCoordinator.swift */; };
+		3FDAA262706EF2AD3BE90DAD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DECD0F340D08E7C6A9DA7895 /* Assets.xcassets */; };
+		41F4E7D3511BC95898F28C1E /* SpendWiseWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A51074760A1B727B0062A42B /* SpendWiseWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		489D011A54CC678E898F126D /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F393F254FB82F54E46DCFA58 /* RootView.swift */; };
+		55E9D0F4B709E44D056AA624 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5045C982E8BA4DC7D934683 /* SettingsView.swift */; };
+		6DC1656F3B4873F10907CF39 /* TransactionFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB0D73F26DA704ACF412E7C9 /* TransactionFormView.swift */; };
+		75CFD0C67965211ABCAC13DF /* CSVImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90D890C341BD75F9C0C8AFC1 /* CSVImportView.swift */; };
+		7E8373A47BE09DCC9AE65A25 /* SeedData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DC94B15A39FBA7DA2374A95 /* SeedData.swift */; };
+		84F2BDDEA10DF379BA82B266 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEC9005577B1C4F90A9864CF /* ContentView.swift */; };
+		85377AAE31C95F7EDD551A12 /* CSVTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F192BB94DF8D261403A648D0 /* CSVTests.swift */; };
+		8D7849D52151A083AC6B4874 /* ScreenshotTour.swift in Sources */ = {isa = PBXBuildFile; fileRef = C005529BF04B577CBEA5A167 /* ScreenshotTour.swift */; };
+		A1DB3783B221C2DEFA19A29C /* BudgetMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = B80A1BCDA03A8F21C8B91A0B /* BudgetMath.swift */; };
+		BB9EAC4EF19BC4B653C0A66C /* BudgetMathTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 988CA563885D025B707F5B42 /* BudgetMathTests.swift */; };
+		C90A9FC3BA7C29516DCD70A0 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80AA18A27134759FBEEE22BF /* SharedStore.swift */; };
+		C90B3D801A79D0C2439BFE68 /* TransactionCSV.swift in Sources */ = {isa = PBXBuildFile; fileRef = A66E438DD13AE4A41EE3E261 /* TransactionCSV.swift */; };
+		D1F1E711482673C8F839F70A /* AppLockController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 694FD931257DAB5AF5BA5209 /* AppLockController.swift */; };
+		D350CE3CFC210C0D6DCBCBDC /* BudgetMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = B80A1BCDA03A8F21C8B91A0B /* BudgetMath.swift */; };
+		DBB6363E23D99BA34849614F /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250295788B826E6F1F2216EB /* Formatting.swift */; };
+		E19CE94B17BE2577B0A7794F /* SpendWiseWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A75DF2A316E52BB399D537F8 /* SpendWiseWidget.swift */; };
+		E66C5BE420F5882D8EB4CF06 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DD5AB35107EC908EBFDC5AA /* Models.swift */; };
+		F6423F4DD01542C76513F8A1 /* BudgetListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81820598C39FFB309297C84F /* BudgetListView.swift */; };
+		F7272D4EFEC1D63B7C08AC01 /* BudgetFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07DB637548EC2BF8E30A2B9A /* BudgetFormView.swift */; };
+		F842814B923CDC2A2D006A05 /* SpendWiseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E04C4117C178596B46A4BAC1 /* SpendWiseApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		103C1E461360063B6257EAD4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BA5EB1615A1CD0AAD26B012C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4D9D57C373A5ACA64CEEBD98;
+			remoteInfo = SpendWise;
+		};
+		1B9673E9FD0733C6BB822E45 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BA5EB1615A1CD0AAD26B012C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B45A231809DB14CCCA595770;
+			remoteInfo = SpendWiseWidget;
+		};
+		9F5285967A5198B0EFE87C3C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BA5EB1615A1CD0AAD26B012C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4D9D57C373A5ACA64CEEBD98;
+			remoteInfo = SpendWise;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		6DCDC647513593E04DA87F21 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				41F4E7D3511BC95898F28C1E /* SpendWiseWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		02FF693804CCFDC898F8D76F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		07DB637548EC2BF8E30A2B9A /* BudgetFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetFormView.swift; sourceTree = "<group>"; };
+		08C93D1144C36683F68B9978 /* TrendsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendsView.swift; sourceTree = "<group>"; };
+		1CEC1FC85049B78887157CA3 /* LockScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LockScreenView.swift; sourceTree = "<group>"; };
+		250295788B826E6F1F2216EB /* Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
+		3FE673DD3EF3B3C666378D24 /* SpendWiseWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SpendWiseWidget.entitlements; sourceTree = "<group>"; };
+		58DF57D03820925B278C7AA1 /* CSV.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSV.swift; sourceTree = "<group>"; };
+		694FD931257DAB5AF5BA5209 /* AppLockController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLockController.swift; sourceTree = "<group>"; };
+		6DD5AB35107EC908EBFDC5AA /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		7116CAF1441B45E925153BC1 /* TransactionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionListView.swift; sourceTree = "<group>"; };
+		80AA18A27134759FBEEE22BF /* SharedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedStore.swift; sourceTree = "<group>"; };
+		81820598C39FFB309297C84F /* BudgetListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetListView.swift; sourceTree = "<group>"; };
+		819F1F8CF2BD558677F521AA /* SmokeUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmokeUITests.swift; sourceTree = "<group>"; };
+		8F4243C200F78E3D32439F2B /* SpendWiseUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SpendWiseUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		90D890C341BD75F9C0C8AFC1 /* CSVImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVImportView.swift; sourceTree = "<group>"; };
+		9217E1C9670B190AEB691AB9 /* SpendWiseTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SpendWiseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		988CA563885D025B707F5B42 /* BudgetMathTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetMathTests.swift; sourceTree = "<group>"; };
+		9DC94B15A39FBA7DA2374A95 /* SeedData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedData.swift; sourceTree = "<group>"; };
+		A51074760A1B727B0062A42B /* SpendWiseWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = SpendWiseWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A66E438DD13AE4A41EE3E261 /* TransactionCSV.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionCSV.swift; sourceTree = "<group>"; };
+		A75DF2A316E52BB399D537F8 /* SpendWiseWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpendWiseWidget.swift; sourceTree = "<group>"; };
+		B80A1BCDA03A8F21C8B91A0B /* BudgetMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetMath.swift; sourceTree = "<group>"; };
+		BD26CB56B60917F0E7663E28 /* SpendWise.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SpendWise.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C005529BF04B577CBEA5A167 /* ScreenshotTour.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotTour.swift; sourceTree = "<group>"; };
+		C5045C982E8BA4DC7D934683 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		CB0D73F26DA704ACF412E7C9 /* TransactionFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionFormView.swift; sourceTree = "<group>"; };
+		D0C25E5CFECA71856393A9AA /* SpendWise.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SpendWise.entitlements; sourceTree = "<group>"; };
+		D4A83A5C57AFC7BA70C90B73 /* BudgetAlertCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetAlertCoordinator.swift; sourceTree = "<group>"; };
+		DEC9005577B1C4F90A9864CF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		DECD0F340D08E7C6A9DA7895 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E04C4117C178596B46A4BAC1 /* SpendWiseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpendWiseApp.swift; sourceTree = "<group>"; };
+		E5E39A4DE50F97246D039511 /* BudgetAlerts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetAlerts.swift; sourceTree = "<group>"; };
+		ED446D2B3C83262610D14F45 /* CategoryManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryManagerView.swift; sourceTree = "<group>"; };
+		F192BB94DF8D261403A648D0 /* CSVTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVTests.swift; sourceTree = "<group>"; };
+		F393F254FB82F54E46DCFA58 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		18FAF6DBCC8E1022A31576BB /* SpendWiseTests */ = {
+			isa = PBXGroup;
+			children = (
+				988CA563885D025B707F5B42 /* BudgetMathTests.swift */,
+				F192BB94DF8D261403A648D0 /* CSVTests.swift */,
+			);
+			path = SpendWiseTests;
+			sourceTree = "<group>";
+		};
+		5ACE44C67F2973BD4849EB8E /* SpendWiseWidget */ = {
+			isa = PBXGroup;
+			children = (
+				02FF693804CCFDC898F8D76F /* Info.plist */,
+				3FE673DD3EF3B3C666378D24 /* SpendWiseWidget.entitlements */,
+				A75DF2A316E52BB399D537F8 /* SpendWiseWidget.swift */,
+			);
+			path = SpendWiseWidget;
+			sourceTree = "<group>";
+		};
+		693A0683CE8CCDD2CE557A4E /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				ED446D2B3C83262610D14F45 /* CategoryManagerView.swift */,
+				90D890C341BD75F9C0C8AFC1 /* CSVImportView.swift */,
+				C5045C982E8BA4DC7D934683 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		6EAD9ACD5B8B0B45EF540B5B = {
+			isa = PBXGroup;
+			children = (
+				EF2F142CDA30DDD653936CED /* Shared */,
+				C81B0EBF2C43C07B7B44CAF9 /* SpendWise */,
+				18FAF6DBCC8E1022A31576BB /* SpendWiseTests */,
+				8A16114CB2D066C6D0737DAC /* SpendWiseUITests */,
+				5ACE44C67F2973BD4849EB8E /* SpendWiseWidget */,
+				E79F8958110FAC64CEBFF82B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8A16114CB2D066C6D0737DAC /* SpendWiseUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C005529BF04B577CBEA5A167 /* ScreenshotTour.swift */,
+				819F1F8CF2BD558677F521AA /* SmokeUITests.swift */,
+			);
+			path = SpendWiseUITests;
+			sourceTree = "<group>";
+		};
+		94321DAE7F60D5221B6F8067 /* Trends */ = {
+			isa = PBXGroup;
+			children = (
+				08C93D1144C36683F68B9978 /* TrendsView.swift */,
+			);
+			path = Trends;
+			sourceTree = "<group>";
+		};
+		A2FD8164EFAADEA9B904871B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				DEC9005577B1C4F90A9864CF /* ContentView.swift */,
+				1CEC1FC85049B78887157CA3 /* LockScreenView.swift */,
+				F393F254FB82F54E46DCFA58 /* RootView.swift */,
+				AB6C9FB71A0E1E3932C8AC89 /* Budgets */,
+				693A0683CE8CCDD2CE557A4E /* Settings */,
+				B86E77111F02278E0BB0DA73 /* Transactions */,
+				94321DAE7F60D5221B6F8067 /* Trends */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AB6C9FB71A0E1E3932C8AC89 /* Budgets */ = {
+			isa = PBXGroup;
+			children = (
+				07DB637548EC2BF8E30A2B9A /* BudgetFormView.swift */,
+				81820598C39FFB309297C84F /* BudgetListView.swift */,
+			);
+			path = Budgets;
+			sourceTree = "<group>";
+		};
+		B86E77111F02278E0BB0DA73 /* Transactions */ = {
+			isa = PBXGroup;
+			children = (
+				CB0D73F26DA704ACF412E7C9 /* TransactionFormView.swift */,
+				7116CAF1441B45E925153BC1 /* TransactionListView.swift */,
+			);
+			path = Transactions;
+			sourceTree = "<group>";
+		};
+		C81B0EBF2C43C07B7B44CAF9 /* SpendWise */ = {
+			isa = PBXGroup;
+			children = (
+				DECD0F340D08E7C6A9DA7895 /* Assets.xcassets */,
+				D0C25E5CFECA71856393A9AA /* SpendWise.entitlements */,
+				E04C4117C178596B46A4BAC1 /* SpendWiseApp.swift */,
+				F720DF8FB30F3CB70DD02F55 /* Support */,
+				A2FD8164EFAADEA9B904871B /* Views */,
+			);
+			path = SpendWise;
+			sourceTree = "<group>";
+		};
+		E79F8958110FAC64CEBFF82B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BD26CB56B60917F0E7663E28 /* SpendWise.app */,
+				9217E1C9670B190AEB691AB9 /* SpendWiseTests.xctest */,
+				8F4243C200F78E3D32439F2B /* SpendWiseUITests.xctest */,
+				A51074760A1B727B0062A42B /* SpendWiseWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EF2F142CDA30DDD653936CED /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B80A1BCDA03A8F21C8B91A0B /* BudgetMath.swift */,
+				250295788B826E6F1F2216EB /* Formatting.swift */,
+				6DD5AB35107EC908EBFDC5AA /* Models.swift */,
+				80AA18A27134759FBEEE22BF /* SharedStore.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F720DF8FB30F3CB70DD02F55 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				694FD931257DAB5AF5BA5209 /* AppLockController.swift */,
+				D4A83A5C57AFC7BA70C90B73 /* BudgetAlertCoordinator.swift */,
+				E5E39A4DE50F97246D039511 /* BudgetAlerts.swift */,
+				58DF57D03820925B278C7AA1 /* CSV.swift */,
+				9DC94B15A39FBA7DA2374A95 /* SeedData.swift */,
+				A66E438DD13AE4A41EE3E261 /* TransactionCSV.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0261188052BA2B7E9B227065 /* SpendWiseUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B2064FB5B7292F8F3FD8D9FB /* Build configuration list for PBXNativeTarget "SpendWiseUITests" */;
+			buildPhases = (
+				29E5A9C31402B3DE64627AED /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3F6721BBC5527D87EDCB4388 /* PBXTargetDependency */,
+			);
+			name = SpendWiseUITests;
+			packageProductDependencies = (
+			);
+			productName = SpendWiseUITests;
+			productReference = 8F4243C200F78E3D32439F2B /* SpendWiseUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		07FD6E44403FA9F472B2CD3E /* SpendWiseTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 995CE04EBF43A22134918B60 /* Build configuration list for PBXNativeTarget "SpendWiseTests" */;
+			buildPhases = (
+				62BEE04CB96F0C29358E8628 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A65A7B4D415451122BDA7C7E /* PBXTargetDependency */,
+			);
+			name = SpendWiseTests;
+			packageProductDependencies = (
+			);
+			productName = SpendWiseTests;
+			productReference = 9217E1C9670B190AEB691AB9 /* SpendWiseTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4D9D57C373A5ACA64CEEBD98 /* SpendWise */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A4CF813043B3C542916339FA /* Build configuration list for PBXNativeTarget "SpendWise" */;
+			buildPhases = (
+				978242DE9CA42ADFDC4A13F2 /* Sources */,
+				2C3DF53E4AB4928434D10839 /* Resources */,
+				6DCDC647513593E04DA87F21 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3078957BF01C312049FB0EA3 /* PBXTargetDependency */,
+			);
+			name = SpendWise;
+			packageProductDependencies = (
+			);
+			productName = SpendWise;
+			productReference = BD26CB56B60917F0E7663E28 /* SpendWise.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B45A231809DB14CCCA595770 /* SpendWiseWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0C8DBC68161A939C3268915A /* Build configuration list for PBXNativeTarget "SpendWiseWidget" */;
+			buildPhases = (
+				CD615F9B931603B364034B53 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SpendWiseWidget;
+			packageProductDependencies = (
+			);
+			productName = SpendWiseWidget;
+			productReference = A51074760A1B727B0062A42B /* SpendWiseWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BA5EB1615A1CD0AAD26B012C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0261188052BA2B7E9B227065 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 4D9D57C373A5ACA64CEEBD98;
+					};
+					07FD6E44403FA9F472B2CD3E = {
+						ProvisioningStyle = Automatic;
+					};
+					4D9D57C373A5ACA64CEEBD98 = {
+						ProvisioningStyle = Automatic;
+					};
+					B45A231809DB14CCCA595770 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 0588285240F2AA9D332D4EB9 /* Build configuration list for PBXProject "SpendWise" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6EAD9ACD5B8B0B45EF540B5B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E79F8958110FAC64CEBFF82B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4D9D57C373A5ACA64CEEBD98 /* SpendWise */,
+				07FD6E44403FA9F472B2CD3E /* SpendWiseTests */,
+				0261188052BA2B7E9B227065 /* SpendWiseUITests */,
+				B45A231809DB14CCCA595770 /* SpendWiseWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2C3DF53E4AB4928434D10839 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3FDAA262706EF2AD3BE90DAD /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		29E5A9C31402B3DE64627AED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D7849D52151A083AC6B4874 /* ScreenshotTour.swift in Sources */,
+				0E5D9052721DE609277FFE60 /* SmokeUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		62BEE04CB96F0C29358E8628 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB9EAC4EF19BC4B653C0A66C /* BudgetMathTests.swift in Sources */,
+				85377AAE31C95F7EDD551A12 /* CSVTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		978242DE9CA42ADFDC4A13F2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1F1E711482673C8F839F70A /* AppLockController.swift in Sources */,
+				3EAF02C26C5EC1D126ED5CBD /* BudgetAlertCoordinator.swift in Sources */,
+				13DD10C7FA20CBA24EA591A5 /* BudgetAlerts.swift in Sources */,
+				F7272D4EFEC1D63B7C08AC01 /* BudgetFormView.swift in Sources */,
+				F6423F4DD01542C76513F8A1 /* BudgetListView.swift in Sources */,
+				A1DB3783B221C2DEFA19A29C /* BudgetMath.swift in Sources */,
+				01FCB0D22563626ECA540473 /* CSV.swift in Sources */,
+				75CFD0C67965211ABCAC13DF /* CSVImportView.swift in Sources */,
+				029CEEB93A4ADB67A1235934 /* CategoryManagerView.swift in Sources */,
+				84F2BDDEA10DF379BA82B266 /* ContentView.swift in Sources */,
+				15F4B4D7E96D81674FD45DBC /* Formatting.swift in Sources */,
+				13CCA1C8C56DBE4B639BFCD0 /* LockScreenView.swift in Sources */,
+				1582DA28BAB9B11F67ADC878 /* Models.swift in Sources */,
+				489D011A54CC678E898F126D /* RootView.swift in Sources */,
+				7E8373A47BE09DCC9AE65A25 /* SeedData.swift in Sources */,
+				55E9D0F4B709E44D056AA624 /* SettingsView.swift in Sources */,
+				C90A9FC3BA7C29516DCD70A0 /* SharedStore.swift in Sources */,
+				F842814B923CDC2A2D006A05 /* SpendWiseApp.swift in Sources */,
+				C90B3D801A79D0C2439BFE68 /* TransactionCSV.swift in Sources */,
+				6DC1656F3B4873F10907CF39 /* TransactionFormView.swift in Sources */,
+				2F25312DDBF3C64089A0DA8F /* TransactionListView.swift in Sources */,
+				0F9E22216E69C6FC0C99A989 /* TrendsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD615F9B931603B364034B53 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D350CE3CFC210C0D6DCBCBDC /* BudgetMath.swift in Sources */,
+				DBB6363E23D99BA34849614F /* Formatting.swift in Sources */,
+				E66C5BE420F5882D8EB4CF06 /* Models.swift in Sources */,
+				0E9E4051E71330AE2DD6CD4E /* SharedStore.swift in Sources */,
+				E19CE94B17BE2577B0A7794F /* SpendWiseWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3078957BF01C312049FB0EA3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B45A231809DB14CCCA595770 /* SpendWiseWidget */;
+			targetProxy = 1B9673E9FD0733C6BB822E45 /* PBXContainerItemProxy */;
+		};
+		3F6721BBC5527D87EDCB4388 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4D9D57C373A5ACA64CEEBD98 /* SpendWise */;
+			targetProxy = 9F5285967A5198B0EFE87C3C /* PBXContainerItemProxy */;
+		};
+		A65A7B4D415451122BDA7C7E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4D9D57C373A5ACA64CEEBD98 /* SpendWise */;
+			targetProxy = 103C1E461360063B6257EAD4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		32108AD8D0E86AA9477AAEC3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SpendWise/SpendWise.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "SpendWise locks your financial data behind Face ID.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.spendwise;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4F06ABC969A786A024D9A3DE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SpendWise/SpendWise.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "SpendWise locks your financial data behind Face ID.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.spendwise;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4F9550998DC934E215183BF8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.SpendWiseTests;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SpendWise.app/SpendWise";
+			};
+			name = Debug;
+		};
+		55FC9589DE4E38F701AF00EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.SpendWiseUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SpendWise;
+			};
+			name = Release;
+		};
+		6C3FAC0A904D74E4BD5109D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		7ABD6C79EBD59A4F281D86ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SpendWiseWidget/SpendWiseWidget.entitlements;
+				INFOPLIST_FILE = SpendWiseWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.spendwise.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9582FF8088C8852591B9AE94 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SpendWiseWidget/SpendWiseWidget.entitlements;
+				INFOPLIST_FILE = SpendWiseWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.spendwise.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AF5986C2CC1C4C3DEFE10C87 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		AFBCF2708780D7EA2A6D98F4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.SpendWiseUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SpendWise;
+			};
+			name = Debug;
+		};
+		C30C1864EB0571F8193B0215 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.SpendWiseTests;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SpendWise.app/SpendWise";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0588285240F2AA9D332D4EB9 /* Build configuration list for PBXProject "SpendWise" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6C3FAC0A904D74E4BD5109D4 /* Debug */,
+				AF5986C2CC1C4C3DEFE10C87 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		0C8DBC68161A939C3268915A /* Build configuration list for PBXNativeTarget "SpendWiseWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9582FF8088C8852591B9AE94 /* Debug */,
+				7ABD6C79EBD59A4F281D86ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		995CE04EBF43A22134918B60 /* Build configuration list for PBXNativeTarget "SpendWiseTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4F9550998DC934E215183BF8 /* Debug */,
+				C30C1864EB0571F8193B0215 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A4CF813043B3C542916339FA /* Build configuration list for PBXNativeTarget "SpendWise" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				32108AD8D0E86AA9477AAEC3 /* Debug */,
+				4F06ABC969A786A024D9A3DE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B2064FB5B7292F8F3FD8D9FB /* Build configuration list for PBXNativeTarget "SpendWiseUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AFBCF2708780D7EA2A6D98F4 /* Debug */,
+				55FC9589DE4E38F701AF00EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BA5EB1615A1CD0AAD26B012C /* Project object */;
+}
